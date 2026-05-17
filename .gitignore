@@ -1,0 +1,5 @@
+node_modules/ 
+.next/ 
+out/ 
+.env*.local 
+temp-visual-preview-3011.mjs 
